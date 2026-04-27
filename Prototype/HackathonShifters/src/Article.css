@@ -1,0 +1,35 @@
+.article1{
+    height: 370px;
+    width: 800px;
+}
+
+.article2{
+    height: 350px;
+    width: 800px;
+}
+
+.article3{
+    height: 260px;
+    width: 800px;
+}
+
+.image{
+    height: 115%;
+    width: 100%;
+}
+
+.stats{
+    width: 300px;
+    margin-top: 40px;
+
+}
+
+.output{
+    font-size: 30px;
+}
+
+.Stat{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}

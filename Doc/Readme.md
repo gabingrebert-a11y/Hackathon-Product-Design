@@ -1,0 +1,1 @@
+## Ce dossier contient une suite de fichiers (.md et .png), indiquant le déroulement du projet, les personnes touchées et visées ainsi que toutes les fonctionnalités de notre projet Hackathon
